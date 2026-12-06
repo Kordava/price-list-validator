@@ -1,0 +1,19 @@
+{
+  "rows_checked": 4,
+  "issues": [
+    {
+      "line": 3,
+      "code": "duplicate_sku",
+      "first_line": 2
+    },
+    {
+      "line": 4,
+      "code": "invalid_price"
+    }
+  ],
+  "catalog": {
+    "status": "unavailable",
+    "requested_skus": 3,
+    "missing_skus": null
+  }
+}
